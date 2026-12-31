@@ -5,7 +5,7 @@
 <h1 align="center">ETF Palette</h1>
 
 <p align="center">
-  可以換主題的 ETF 記錄 App<br>
+  換個風格看ETF<br>
   換的不只是顏色。
 </p>
 
